@@ -28,7 +28,7 @@ def download_new_cat_image():
     download_file(url)
 
 
-def create_dir(dir_name): 
+def create_dir(dir_name):
     os.makedirs(dir_name, exist_ok=True)
 
 
